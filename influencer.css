@@ -1,0 +1,343 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+.poppins-font {
+  font-family: "Poppins", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+main{
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+
+.nav-bar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.menu-icon{
+    width: 24px;
+    cursor: pointer;
+    display: none;
+}
+.menu-icon span {
+    display: block;
+    height: 3px;
+    background: #000;
+    margin: 4px 0;
+    border-radius: 2px;
+   
+    
+}
+.nav-sec{
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.nav-links{
+    list-style: none;
+    display: flex;
+    gap: 34px;
+ 
+}
+.nav-link{
+    text-decoration: none;
+}
+.brand{
+    width:243px ;
+    height: 52.2px;
+    font-size: 1.5rem;
+    font-weight:bold ;
+    color: #3A3A3A;
+
+}
+.nav-items a{
+    font-size: 1rem;
+    font-weight:600;
+    color: #3A3A3A;
+
+}
+.nav-bar img{
+    width: 24px;
+    height: 24px;
+}
+
+/* banner saction */
+.banner{
+    display: flex;
+    width: 1188px;
+    height: 475px;
+    background-image: url(influencer-gear/images/Circle\ design.svg);
+    background-repeat: no-repeat;
+    background-position: right ;
+    justify-content: center;
+    align-items: center;
+    gap: 149px;
+    margin-top:50px ;
+
+}
+.banner-intro{
+    font-size:3.25rem ;
+    width: 582px;
+    height: 133px;
+}
+.banner-para{
+    height: 60.9px;
+    width: 505px;
+    font-size: 1rem;
+    color: #3A3A3A;
+    font-weight: 600;
+    margin-top: 16px;
+}
+.pre-btn{
+    width: 196px;
+    height: 44px;
+    color:#FFFFFF ;
+    background-color:#E02C6D ;
+    border: none;
+    border-radius: 41px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+
+}
+.camera-img{
+    width: 440px;
+    height: 414px;
+}
+
+/*company information  */
+
+
+.company-img{
+    display: grid;
+    grid-template-columns: repeat(6 , 1fr);
+    /* justify-content: center;
+    align-items: center; */
+    width: 1110px;
+    height: 110px;
+    align-items: center;
+    margin-top: 68px;
+    border-top: 1px solid #AAAAAA;
+    border-bottom: 1px solid #AAAAAA;
+    margin-left: 90px;
+}
+
+
+.company-img img{
+    width: 55px;
+    height: 31px;
+    margin-left: 60px;
+}
+
+
+/* product related contant */
+
+.heading{
+    font-size: 1.75rem;
+    margin-top:113px ;
+    margin-bottom:30px ;
+    text-align: center;
+
+}    
+
+
+
+
+
+.Products{
+    width: 329px;
+    height: 476px;
+    border: none;
+    border-radius:5px;
+    /* border: 2px solid red; */
+    box-shadow: 0 0 40px 0 rgba(0, 0, 0, 0.15);
+    
+}
+.product-card,.img{
+    width: 300px;
+    height: 256px;
+    border: none;
+    border-radius: 5px;
+    padding-top: 8.5px;
+    padding-left:7px;
+
+}
+.pdt-name{
+    width: 240px;
+    height: 40px;
+    font-size: 1.75rem;
+    margin-bottom: 6px;
+    margin-top: 16px;
+
+}
+.star-img img{
+    width: 80px;
+    font-size:1.15rem; 
+   
+}
+.price {
+    margin: 0px;
+}
+
+
+
+
+.product-name{
+    width: 196px;
+    height: 61px;
+    font-size: 1.15rem;
+    margin:0px
+
+}
+
+
+.rating-star {
+    max-width: 122px;
+    max-height: 32px;
+    display: flex;
+    justify-content: space-between;
+}
+
+
+
+.all-pro-info{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 30px;
+    margin-left: 98px;
+    
+}
+
+.pr-padding{
+    padding-left: 7px;
+}
+
+.btn-seemore {
+    width: 1135px;
+    height: 50px;
+    align-items: center;
+    display: flex;
+    justify-content: end;
+    margin-top: 25px;
+}
+
+.se-mr{
+    align-items: end;
+    width: 99px;
+    height: 24px;
+    color: #E02C6D;
+    background: transparent;
+    font-weight: bold;
+    font-size: 1rem;
+    border: none;
+}
+
+/* feature container */
+
+
+.feature-all{
+    width: 1110px;
+    height: 270px;
+    display: flex;
+    gap: 96px;
+    margin-top: 94px;
+}
+
+.feature-banner img{
+    width: 404px;
+    height: 270px;
+    border: none;
+    border-radius: 7px;
+
+}
+.feature-wri{
+    width: 610px;
+    height: 224px;
+}
+
+.feature-heading{
+    font-size: 2.35rem;
+    font-weight: bold;
+    margin: 0;
+}
+.feature-para{
+    font-size: 1rem;
+    color:#6C6C6C ;
+    font-weight: bold;
+    line-height: 28px;
+    width: 501px;
+    height: 88px;
+    margin-top: 16px;
+}
+
+
+.join-now{
+    width: 155px;
+    height: 44px;
+    color:#FFFFFF ;
+    background-color:#E02C6D ;
+    border: none;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 16px;
+}
+
+@media screen and (max-width:576px) {
+
+
+    /* nav things */
+    .brand{
+        font-size: 1rem;
+    }
+    .nav-bar ,.nav-sec{
+        justify-content: center;
+        
+    }
+    .menu-icon{
+        display: block;
+        
+    }
+    
+    .nav-links a{
+        display: none;
+    }
+
+    #scarch{
+        display: none;
+    }
+
+
+
+    /* banner section */
+    .banner{
+        flex-direction: column;
+        max-width: 360px;
+        
+    }
+
+    .banner-wri{
+        font-size:1.75rem;
+        text-align: center;
+        width: 360px;
+        height: 222px;
+    }
+    .banner-para{
+        width: 321px;
+        height: 65px;
+        font-size:0.875rem ;
+
+
+    }
+
+    .pre-btn{
+        width: 194px;
+        height: 44px;
+
+    }
+
+}
