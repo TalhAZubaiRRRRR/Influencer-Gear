@@ -6,6 +6,11 @@
   font-optical-sizing: auto;
   font-style: normal;
 }
+*{
+    margin: 0;
+    padding: 0;
+}
+
 main{
     max-width: 1200px;
     margin: 0 auto;
@@ -17,6 +22,7 @@ main{
     display: flex;
     justify-content: space-between;
     align-items: center;
+    margin-top:95px;
 }
 
 .menu-icon{
@@ -227,13 +233,14 @@ main{
 
 .se-mr{
     align-items: end;
-    width: 99px;
+    width: 102px;
     height: 24px;
     color: #E02C6D;
     background: transparent;
     font-weight: bold;
     font-size: 1rem;
     border: none;
+    cursor: pointer;
 }
 
 /* feature container */
@@ -245,6 +252,7 @@ main{
     display: flex;
     gap: 96px;
     margin-top: 94px;
+    margin-bottom: 50px;
 }
 
 .feature-banner img{
@@ -287,57 +295,92 @@ main{
     margin-top: 16px;
 }
 
+
+
+/* footer container */
+.ft-all{
+    width: auto;
+    height: 239px;
+    text-align: center;
+    background-color:#0A0826 ;
+    padding-top: 50px;
+    
+
+
+}
+.fotter-items{
+    max-width: 262px;
+    max-height: 139px;
+    margin:0 auto;
+
+} 
+.heading-ft{
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #FFFFFF;
+}
+
+.copyright{
+    font-size: 0.87rem;
+    font-weight: bold;
+    color: #D9DBE1;
+
+}
+.all-right{
+    font-size: 0.87;
+    font-weight: bold;
+    color: #D9DBE1;
+}
+.social-media{
+    width: 176px;
+    height: 32px;
+    display: flex;
+    margin: 0 auto;
+    gap: 16px;
+}
+.social{
+    width: 32px;
+    height: 32px;
+    
+}
+
 @media screen and (max-width:576px) {
 
 
-    /* nav things */
-    .brand{
-        font-size: 1rem;
-    }
-    .nav-bar ,.nav-sec{
-        justify-content: center;
-        
-    }
-    .menu-icon{
-        display: block;
-        
-    }
-    
-    .nav-links a{
-        display: none;
-    }
-
-    #scarch{
-        display: none;
-    }
-
-
-
-    /* banner section */
-    .banner{
-        flex-direction: column;
+    /* *{
         max-width: 360px;
+
+    }
+
+
+   */
+
+
+
+    .nav-bar{
+        width: 328px;
+        height: 24px;
+        margin-top: 35px;
         
-    }
-
-    .banner-wri{
-        font-size:1.75rem;
-        text-align: center;
-        width: 360px;
-        height: 222px;
-    }
-    .banner-para{
-        width: 321px;
-        height: 65px;
-        font-size:0.875rem ;
-
 
     }
-
-    .pre-btn{
-        width: 194px;
-        height: 44px;
-
+    .brand{
+        font-size: 16px;
+        font-weight: bold;
+        
+        position: absolute;
     }
+    .nav-links{
+        display: none;
+    }
+    #card{
+        display: block;
+    }
+
+
+
+    /* nav things */
+
+
 
 }
